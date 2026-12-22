@@ -1,0 +1,14 @@
+name: Solicitar licença da Linha de bancada
+description: Peça contato sobre os três arquivos STL completos.
+title: "Interesse em licença da Linha de bancada"
+body:
+  - type: markdown
+    attributes:
+      value: "Esta consulta é pública. Use apenas informações que possam ser publicadas."
+  - type: textarea
+    id: projeto
+    attributes:
+      label: Diâmetros aproximados e uso
+      placeholder: "Exemplo: cabos de 4 a 6 mm numa bancada de eletrônica."
+    validations:
+      required: true
