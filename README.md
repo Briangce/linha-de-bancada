@@ -13,4 +13,4 @@ Os quatro arquivos foram verificados quanto a dimensões, volume positivo e fech
 
 **R$ 129** para uso interno em uma bancada ou equipe. Inclui os modelos fino, misto e largo, o calibre e o guia. A amostra do calibre pode ser baixada para avaliação.
 
-[Solicitar a licença](https://github.com/Briangce/linha-de-bancada/issues/new?template=licenca.yml). Informe só o tamanho aproximado dos cabos. Entrega, pagamento e eventuais permissões de revenda são tratados em privado.
+[Comprar por R$ 129](https://turno.workspace-de-3328.chatgpt.site/loja/linha-de-bancada). O pagamento e a entrega são feitos por e-mail. Para outras licenças ou dúvidas, [abra uma solicitação pública](https://github.com/Briangce/linha-de-bancada/issues/new?template=licenca.yml), sem dados pessoais.
